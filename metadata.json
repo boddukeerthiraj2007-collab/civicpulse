@@ -1,0 +1,6 @@
+{
+  "name": "CivicPulse AI",
+  "description": "AI-powered multilingual civic complaint intelligence platform with hybrid duplicate detection, incident clustering, hotspot mapping, image verification, Matching Lab, and municipal command center.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
